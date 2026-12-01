@@ -1,0 +1,18 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build and Run Smart Route Finder",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoLogo",
+				"-NoExit",
+				"-Command",
+				"g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -Iinclude main.cpp src\\Graph.cpp src\\Algorithms.cpp -o SmartRouteFinder.exe; if ($LASTEXITCODE -eq 0) { .\\SmartRouteFinder.exe }"
+			],
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}
